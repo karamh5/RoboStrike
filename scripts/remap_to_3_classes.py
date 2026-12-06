@@ -4,7 +4,7 @@
   Blue_3 -> blue_3  (class 1)
   everything else (other numbers, base, outpost, sentry...) -> other (class 2)
 
-Usage (from robostrike_cv):
+Usage (from the RoboStrike folder):
   python scripts/remap_to_3_classes.py PATH_TO_DOWNLOADED_DATASET number_data
 Then train with:  data=number_data/data.yaml
 Images with no boxes are kept on purpose (they teach it what is NOT a plate).

@@ -1,6 +1,6 @@
 """M1 demo: run the baseline armor detector on a camera, a video file, or the screen.
 
-Usage (from C:\\Users\\Karam Hammouda\\robostrike_cv):
+Usage (from the RoboStrike folder):
   python scripts/m1_detect.py 0                 # camera / capture card index
   python scripts/m1_detect.py clip.mp4          # video file
   python scripts/m1_detect.py screen            # screen-capture (left half of screen)

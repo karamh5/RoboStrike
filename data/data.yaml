@@ -1,0 +1,5 @@
+nc: 1
+names: [armor]
+train: train/images
+val: valid/images
+test: test/images

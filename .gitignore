@@ -1,6 +1,8 @@
 *.mp4
 *.pt
+*.cache
 __pycache__/
 !models/m1_baseline_armor.pt
 number_data/
 paroxetine_raw/
+.venv/
