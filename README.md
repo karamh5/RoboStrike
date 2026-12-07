@@ -1,10 +1,10 @@
 <p align="center"><img src="assets/banner.svg" alt="ROBOSTRIKE" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-ff4d6a?style=for-the-badge&logo=python&logoColor=0b0d10&labelColor=14181d" alt="Python">
-  <img src="https://img.shields.io/badge/YOLO-ff4d6a?style=for-the-badge&logo=ultralytics&logoColor=0b0d10&labelColor=14181d" alt="YOLO">
-  <img src="https://img.shields.io/badge/OpenCV-ff4d6a?style=for-the-badge&logo=opencv&logoColor=0b0d10&labelColor=14181d" alt="OpenCV">
-  <img src="https://img.shields.io/badge/PyTorch-ff4d6a?style=for-the-badge&logo=pytorch&logoColor=0b0d10&labelColor=14181d" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Python-ff4d6a?style=for-the-badge&logo=python&logoColor=white&labelColor=14181d" alt="Python">
+  <img src="https://img.shields.io/badge/YOLO-ff4d6a?style=for-the-badge&logo=ultralytics&logoColor=white&labelColor=14181d" alt="YOLO">
+  <img src="https://img.shields.io/badge/OpenCV-ff4d6a?style=for-the-badge&logo=opencv&logoColor=white&labelColor=14181d" alt="OpenCV">
+  <img src="https://img.shields.io/badge/PyTorch-ff4d6a?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=14181d" alt="PyTorch">
 </p>
 
 <h3 align="center">The eyes of HEAT Robotics' RoboMaster robot.</h3>
